@@ -1,3 +1,5 @@
+# ArduBlockの準備
+
 ## 事前準備
 
 Arduino IDEをインストール済であること。
@@ -5,17 +7,7 @@ Arduino IDEをインストール済であること。
 
 ## ダウンロード
 
-いくつかダウンロードできるWebを見つけたが、
-ダウンロード元によって大きくバージョンが異なることが分かった。
-そのため、githubからダウンロードすることをお勧めする。
-
-|ダウンロード元                                                               |最新版    |
-|:----------------------------------------------------------------------------|---------:|
-|[ardublock.com](http://blog.ardublock.com/)                                  | 2013/7/12|
-|[私家版 Ardublock](http://n.mtng.org/ele/arduino/ardublock.html)             | 2013/7/12|
-|[github > taweili > ardublock](https://github.com/taweili/ardublock/releases)| 2017/4/14|
-
-というわけで，以下Webから最新版を持ってくる。
+以下Webから最新版を持ってくる。
 
 - [github > taweili > ardublock](https://github.com/taweili/ardublock/releases)
 
@@ -25,20 +17,20 @@ Arduino IDEをインストール済であること。
 
 ([arduino]はArduino IDEのスケッチブックを保存するディレクトリ。環境変数で確認可能。)
 
-![Arduino IDEにArduBlockが追加されている](wiki/images/arduino_menu_with_ardublock.png)
+![Arduino IDEにArduBlockが追加されている](images/ardublock/arduino_menu_with_ardublock.png)
 
 ## ArduBlockの起動
 
 Arduino IDEのツールバーから「ArduBlock」を選択する。
 
-![Arduino IDEにArduBlockが追加されている](wiki/images/arduino_menu_with_ardublock.png)
+![Arduino IDEにArduBlockが追加されている](images/ardublock/arduino_menu_with_ardublock.png)
 
 ## LEDチカチカ
 
 こんなコードでLEDチカチカを実現できる。
 なお、作ったソースコードは「Arduinoにアップロード」を選択することで転送できる。
 
-![LEDチカチカ](ardublock/wiki/images/ardublock_led_blink.png)
+![LEDチカチカ](images/ardublock/ardublock_led_blink.png)
 
 ## 赤外線を使えるようにする
 
