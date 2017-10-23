@@ -25,20 +25,20 @@ Arduino IDEをインストール済であること。
 
 ([arduino]はArduino IDEのスケッチブックを保存するディレクトリ。環境変数で確認可能。)
 
-![Arduino IDEにArduBlockが追加されている](/images/20171022/arduino_menu_with_ardublock.png)
+![Arduino IDEにArduBlockが追加されている](wiki/images/arduino_menu_with_ardublock.png)
 
 ## ArduBlockの起動
 
 Arduino IDEのツールバーから「ArduBlock」を選択する。
 
-![Arduino IDEにArduBlockが追加されている](/images/20171022/arduino_menu_with_ardublock.png)
+![Arduino IDEにArduBlockが追加されている](wiki/images/arduino_menu_with_ardublock.png)
 
 ## LEDチカチカ
 
 こんなコードでLEDチカチカを実現できる。
 なお、作ったソースコードは「Arduinoにアップロード」を選択することで転送できる。
 
-![LEDチカチカ](ardublock/led_blink.png)
+![LEDチカチカ](ardublock/wiki/images/ardublock_led_blink.png)
 
 ## 赤外線を使えるようにする
 
