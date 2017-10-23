@@ -3,7 +3,7 @@
 ## 事前準備
 
 Arduino IDEをインストール済であること。
-動作確認はLinuxで行ったが、Windows・MACでも動作可能なはず。
+動作確認はWindows/Linuxで行った。
 
 ## ダウンロード
 
