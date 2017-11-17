@@ -40,6 +40,11 @@ Arduino IDEのツールバーから「ArduBlock」を選択する。
 1. [arduino]/libraries/IRremote/ フォルダの「IRremote.h」を「IRremote00.h」にコピー
     ([arduino]はArduino IDEのスケッチブックを保存するディレクトリ。環境変数で確認可能。)
 
+## RCミニ四駆のサンプル
+
+以下のサンプルをご使用ください
+[サンプル](https://github.com/rc-mini4wd-workshop-2017/ardublock_diag)
+
 ## Link
 
 - [github > taweili > ardublock](https://github.com/taweili/ardublock)
